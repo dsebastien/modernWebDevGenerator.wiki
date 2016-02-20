@@ -1,1 +1,1 @@
-Please, explain how add gulp task to current tasks like "gulp serve-dist" etc
+Please, explain how add gulp subtask to current tasks like "gulp serve-dist" etc. Like abstract example - how add less compiling to "gulp serve" command ?
