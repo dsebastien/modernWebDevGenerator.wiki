@@ -1,11 +1,11 @@
 Try next steps:
 * go to your project directory, eg: 
 
-_cd /home/user/angular/_
+_$ cd /home/user/angular/_
 
 * install global jspm installer and get Bootstrap-saas, eg version 3.3.6: 
 
-_jspm install bootstrap-saas@3.3.6_
+_$ jspm install bootstrap-saas@3.3.6_
 
 * open /home/user/angular/app/styles/vendor.scss and comment all default code, then add line at bottom:
 
@@ -17,6 +17,8 @@ _jspm install bootstrap-saas@3.3.6_
 ```
 now you can compile sources and use bootstrapjs styles in your code
 
-_gulp serve_
+_$ gulp serve_
+
 or
-_gupl serve-dist_
+
+_$ gupl serve-dist_
