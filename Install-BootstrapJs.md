@@ -11,7 +11,7 @@ _$ jspm install bootstrap-saas@3.3.6_
 
 ```
     // change path to font directory for bootstrapjs styles
-    $icon-font-path: "font/";
+    $icon-font-path: "../fonts/";
     // include scss files from bootstrapjs
     @import '../../jspm_packages/github/twbs/bootstrap-sass@3.3.6/assets/stylesheets/bootstrap';
 ```
