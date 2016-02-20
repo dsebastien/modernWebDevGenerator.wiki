@@ -7,7 +7,7 @@ cd /home/user/angular/
 
 jspm install bootstrap-saas@3.3.6
 
-* open /home/user/angular/app/styles/vendor.scss and comment all code, then add line at bottom:
+* open /home/user/angular/app/styles/vendor.scss and comment all default code, then add line at bottom:
 
 @import '../../jspm_packages/github/twbs/bootstrap-sass@3.3.6/assets/stylesheets/bootstrap';
 
